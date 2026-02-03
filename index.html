@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>User Registration</h2>
+    <form id="regForm">
+
+        <label>Full Name</label>
+        <input type="text" id="name">
+        <small class="error" id="nameError"></small>
+
+        <label>Email</label>
+        <input type="text" id="email">
+        <small class="error" id="emailError"></small>
+
+        <label>Password</label>
+        <input type="password" id="password">
+        <div id="strength"></div>
+        <small class="error" id="passError"></small>
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword">
+        <small class="error" id="confirmError"></small>
+
+        <label>Phone Number</label>
+        <input type="text" id="phone">
+        <small class="error" id="phoneError"></small>
+
+        <label>Gender</label>
+        <div class="radio-group">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+        </div>
+        <small class="error" id="genderError"></small>
+
+        <div class="terms">
+            <input type="checkbox" id="terms"> I accept Terms & Conditions
+        </div>
+        <small class="error" id="termsError"></small>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
